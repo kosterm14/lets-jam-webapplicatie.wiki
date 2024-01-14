@@ -1,36 +1,36 @@
 ### Standup #1
 `12-01-2024`
 
-### Onze plan van de aankomende week:
+### Ons plan van de aankomende week:
 
 #### Marwa:
 
 `1. Hoe gaat het?`
 
-Het gaat oke met mij, ik ben ook heel druk en ik ben gestressed omdat ik veel moet doen.
+Het gaat oke met mij. Ik ben heel druk en ik ben gestressed, omdat ik veel moet doen.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-Ik ga op de kennisclips pagina focussen en dit afmaken verder ga ik checkpoints schrijven en een begin maken aan mijn weloveweb.
+Ik ga op de kennisclips pagina focussen en dit afmaken. Verder ga ik checkpoints schrijven en een begin maken aan mijn we love web.
 
 `3. Waar loop je tegen aan?`
 
-Mijn videoclips in Hygraph zetten ik heb daar nogsteeds moeite mee.
+Mijn videoclips in Hygraph zetten. Ik heb daar nog steeds moeite mee.
 
 
 #### Danique:
 
 `1. Hoe gaat het?`
 
-
+Het gaat goed, behalve dat ik me niet topfit voel. Ik heb goede planningen gemaakt, dus niet heel erg gestressed.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-
+Ik wil mijn i love web afronden en veel werken aan de visual thinking website. Ik moet het prototype volledig gaan nabouwen.
 
 `3. Waar loop je tegen aan?`
 
-
+Ik zoek de responsive designs van visual thinking, maar daarvoor moet ik bij Marco zijn, want hij zit nog in de hygraph groep van vorig jaar. Hierin zijn de designs gestuurd.
 
 #### Marco:
 
@@ -40,7 +40,7 @@ Gaat goed. Ik heb de feedback van de opdrachtgever verwerkt van de loading scree
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-Begin maaken aan minicursesen maar ik wil ook focussen op mijn checkpoints.
+Begin maken aan minicursussen, maar ik wil ook focussen op mijn checkpoints.
 
 `3. Waar loop je tegen aan?`
 
@@ -50,7 +50,7 @@ Nu nergens tegen.
 
 `1. Hoe gaat het?`
 
-Het was een drukke week, ik had moodswings en ik heb stress van alle stage gesprekken ik ben heel druk. ik heb mijn pagina responsive gemaakt.
+Het was een drukke week, ik had moodswings en ik heb stress van alle stage gesprekken. Ik heb het heel druk. Ik heb mijn pagina responsive gemaakt.
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
@@ -58,4 +58,4 @@ En nu wil ik gaan focussen op mijn artikelen/detail pagina, checkpoints en welov
 
 `3. Waar loop je tegen aan?`
 
-Alle verzetten betreft Hyraph
+Alle verzetten betreft Hyraph.
