@@ -19,6 +19,7 @@ Hij gaf me de feedback dat hij het vet vond maar doordat het hele scherm tijdens
 Ik kreeg hier als feedback dat ik voor de mobiele versie van de header de vormgeving moest veranderen. Hij gaf me hier meerdere potentiële opties: 
 1. Ik zou het logo in het midden kunnen laten maar de navigatie alle 4 hieronder kunnen zetten, onder elkaar.
 2. Ik zou de navigatie in een soortgelijke lijn kunnen zetten die op elke pagina van de website te vinden zijn. Hier zou ik ervoor zorgen dat deze lijn inklapbaar is om de navigatie te kunnen verbergen.
+3. Ik zou de navigatie in een hamburger menu kunnen zetten.
 
 Dit is de lijn die op de andere pagina's staat. De navigatie zou zoiets soortgelijks worden voor optie 2.
 
