@@ -39,3 +39,9 @@ De feedback die ik kreeg voor de home pagina was dat ik de witruimte van de teks
 <img src= "https://github.com/kosterm14/lets-jam-webapplicatie/assets/61830362/29f49d6d-d924-418c-be6b-2e560c1ceb2f" width= 30%>
 
 Ook vroeg ik wat ik moest doen in het lege gat onder de text, tussen de hexagons in het midden. Hier stond eerst een knop maar die is weggehaald en nu is er een gat. Ik dacht eraan er iets decoratiefs in te doen maar ik werd geadviseerd het gewoon zo te laten dus ik ga dat doen.
+
+## Verifiëren met de opdrachtgever
+<img src= "https://github.com/kosterm14/lets-jam-webapplicatie/assets/61830362/3d968433-1306-4597-93ec-608a7a2a0f45" width= 70%>
+
+Ik heb zoals hierboven te zien is nog geverifieerd met de opdrachtgever of de genoteerde feedback wel correct is.
+ 
