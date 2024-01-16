@@ -35,3 +35,5 @@ Het `<picture>` element zal de eerste source gebruiken die toepasselijk is en da
         />
     </picture>
 ```
+
+Als je goed oplet merk je dat ik de extensie :webp replace met :png. Huh, hoort dat niet .webp en .png te zijn? Nee want omdat ik de images uit Hygraph haal ziet de url er dus zo uit "https://media.graphassets.com/output=format:webp/ZOilM43MR7KV7JH7pcUC". Zoals je ziet staat er standaard : voor het formaat en niet .
