@@ -8,7 +8,7 @@ Ik heb de volgende vragen gesteld om de test uit te voeren:
 2. Ik wil nu de tekenmethodes ontdekken en de categorie "creatief denken" lezen.
 3. Nu dat ik klaar ben met lezen, wil ik teruggaan naar de homepage.
 
-**Youssra:**
+**Youssra📌:**
 
 Youssra deed er 55s over om deze drie taken uit te voeren, en dit was haar feedback:
 
@@ -17,7 +17,7 @@ Youssra deed er 55s over om deze drie taken uit te voeren, en dit was haar feedb
 * Toen ik terug wilde naar de homepagina, ging ik automatisch naar de pijl linksboven omdat het niet heel duidelijk is dat ik ook naar de homepagina kan gaan door op het logo te drukken. Als ik geen webontwikkelaar was, zou ik dat wellicht niet weten.
 * Als er een zoekbalk was, had ik direct 'tekenruimte' kunnen typen, wat handig zou zijn zonder extra moeite voor de gebruiker.
 
-**Romeo:**
+**Romeo📌:**
 
 Romeo deed er 50s over om deze drie taken uit te voeren, en dit was zijn feedback:
 
