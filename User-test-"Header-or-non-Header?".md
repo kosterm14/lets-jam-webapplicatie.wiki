@@ -8,7 +8,7 @@ Ik heb de volgende vragen gesteld om de test uit te voeren:
 2. Ik wil nu de tekenmethodes ontdekken en de categorie "creatief denken" lezen.
 3. Nu dat ik klaar ben met lezen, wil ik teruggaan naar de homepage.
 
-**Youssra📌:**
+**Youssra📌:** (Frontend Designer student)
 
 Youssra deed er 55s over om deze drie taken uit te voeren, en dit was haar feedback:
 
@@ -17,13 +17,23 @@ Youssra deed er 55s over om deze drie taken uit te voeren, en dit was haar feedb
 * Toen ik terug wilde naar de homepagina, ging ik automatisch naar de pijl linksboven omdat het niet heel duidelijk is dat ik ook naar de homepagina kan gaan door op het logo te drukken. Als ik geen webontwikkelaar was, zou ik dat wellicht niet weten.
 * Als er een zoekbalk was, had ik direct 'tekenruimte' kunnen typen, wat handig zou zijn zonder extra moeite voor de gebruiker.
 
-**Romeo📌:**
+**Romeo📌:** (Software Engineer student)
 
 Romeo deed er 50s over om deze drie taken uit te voeren, en dit was zijn feedback:
 
 * Waarom staat 'Tekenruimte' niet in de navigatie?
 * Wat kan ik nog meer doen in de tekenruimte? Er lijkt hier niets te gebeuren.
 * Toen ik bij 'Tekenmethodes' was en op een van de categorieën klikte, was het niet duidelijk wat ik zojuist had gedaan, want er veranderde niets. Ook, op de roadmap-pagina van de tekenmethodes was er geen logo of enige manier om terug te gaan, dus gebruikte ik de pijl links, wat niet ideaal was.
+
+**Nade📌:** (Verpleegkundige student)
+
+Nade deed er 1 min over om deze drie taken uit te voeren, en dit was haar feedback:
+
+* Het kostte even scrollen om de tekenruimte te vinden.
+* Is er ergens een zoekoptie voor de categorie 'creatief denken', of moet ik daarvoor naar de tekenmethodes?
+
+
+*
 
 
 ## Usertest Non Header - Nazneen
