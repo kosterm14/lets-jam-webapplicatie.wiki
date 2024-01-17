@@ -33,7 +33,5 @@ Nade deed er 1 min over om deze drie taken uit te voeren, en dit was haar feedba
 * Is er ergens een zoekoptie voor de categorie 'creatief denken', of moet ik daarvoor naar de tekenmethodes?
 
 
-*
-
 
 ## Usertest Non Header - Nazneen
