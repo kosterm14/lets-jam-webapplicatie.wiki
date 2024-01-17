@@ -2,7 +2,7 @@
 
 Het doel van deze user test is om te kijken of de navigatie duidelijk is op de homepagina en of er eventueel een extra header moet komen bij de homepagina. Ik en mijn teamgenoten waren niet allemaal mee eens ik en Danique vonden dat we wel een header moeten hebben en Nazneen en Marco vonden van niet.
 
-Ik heb de volgende vragen gesteld om de test uit te voeren:
+`Ik heb de volgende vragen gesteld om de test uit te voeren:`
 
 1. Als gebruiker wil ik eenvoudig naar de tekenruimte kunnen gaan en daar een hartje kunnen tekenen.
 2. Ik wil nu de tekenmethodes ontdekken en de categorie "creatief denken" lezen.
