@@ -10,11 +10,20 @@ Ik heb de volgende vragen gesteld om de test uit te voeren:
 
 **Youssra:**
 
-Youssra deed er 1:03 minuten over om deze drie taken uit te voeren, en dit was haar feedback:
+Youssra deed er 55s over om deze drie taken uit te voeren, en dit was haar feedback:
 
 * De tekenruimte staat niet in de navigatie, waardoor ik er even naar moest zoeken voordat ik het vond.
 * De filteroptie bij de categorieën in de tekenmethodes was niet erg duidelijk. Ik was niet zeker of ik al op de categorie zat of nog moest klikken.
 * Toen ik terug wilde naar de homepagina, ging ik automatisch naar de pijl linksboven omdat het niet heel duidelijk is dat ik ook naar de homepagina kan gaan door op het logo te drukken. Als ik geen webontwikkelaar was, zou ik dat wellicht niet weten.
 * Als er een zoekbalk was, had ik direct 'tekenruimte' kunnen typen, wat handig zou zijn zonder extra moeite voor de gebruiker.
+
+**Romeo:**
+
+Romeo deed er 50s over om deze drie taken uit te voeren, en dit was zijn feedback:
+
+* Waarom staat 'Tekenruimte' niet in de navigatie?
+* Wat kan ik nog meer doen in de tekenruimte? Er lijkt hier niets te gebeuren.
+* Toen ik bij 'Tekenmethodes' was en op een van de categorieën klikte, was het niet duidelijk wat ik zojuist had gedaan, want er veranderde niets. Ook, op de roadmap-pagina van de tekenmethodes was er geen logo of enige manier om terug te gaan, dus gebruikte ik de pijl links, wat niet ideaal was.
+
 
 ## Usertest Non Header - Nazneen
