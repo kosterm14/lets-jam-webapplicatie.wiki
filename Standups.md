@@ -58,4 +58,70 @@ En nu wil ik gaan focussen op mijn artikelen/detail pagina, checkpoints en welov
 
 `3. Waar loop je tegen aan?`
 
+Alle verzetten betreft Hygraph.
+
+
+***
+
+### Standup #2
+`17-01-2024`
+
+### Ons plan van de aankomende week:
+
+#### Marwa:
+
+`1. Hoe gaat het?`
+
+
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+
+
+`3. Waar loop je tegen aan?`
+
+
+
+
+#### Danique:
+
+`1. Hoe gaat het?`
+
+Het gaat prima. Ik ben nu bezig met de detailpagina van tekenmethodes en heb de tekenruimte even als laatste prioriteit gezet.
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+Ik wil de detailpagina van tekenmethodes afmaken en zo veel mogelijk checkpoints doen.
+
+`3. Waar loop je tegen aan?`
+
+Momenteel loop ik nergens tegenaan.
+
+#### Marco:
+
+`1. Hoe gaat het?`
+
+
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+
+
+`3. Waar loop je tegen aan?`
+
+
+
+#### Nazneen:
+
+`1. Hoe gaat het?`
+
+Het was een drukke week, ik had moodswings en ik heb stress van alle stage gesprekken. Ik heb het heel druk. Ik heb mijn pagina responsive gemaakt.
+
+`2. Wat wil je deze week bereiken (aan werken)?`
+
+En nu wil ik gaan focussen op mijn artikelen/detail pagina, checkpoints en weloveweb website.
+
+`3. Waar loop je tegen aan?`
+
 Alle verzetten betreft Hyraph.
+
