@@ -115,13 +115,13 @@ Momenteel loop ik nergens tegenaan.
 
 `1. Hoe gaat het?`
 
-Het was een drukke week, ik had moodswings en ik heb stress van alle stage gesprekken. Ik heb het heel druk. Ik heb mijn pagina responsive gemaakt.
+
 
 `2. Wat wil je deze week bereiken (aan werken)?`
 
-En nu wil ik gaan focussen op mijn artikelen/detail pagina, checkpoints en weloveweb website.
+
 
 `3. Waar loop je tegen aan?`
 
-Alle verzetten betreft Hyraph.
+
 
