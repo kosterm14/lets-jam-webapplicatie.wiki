@@ -96,4 +96,8 @@ Wingsan deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
 * Het is duidelijk! wist waar ik naartoe moest.
 
+### Conclusie Non Header ⁉️
+
+Uit de non header test is gebleken dat de homepagina navigatie duidelijk is, iedereen kon de artikelen homepagina snel vinden in de homepagina navigatie. Ik vind daarom dat er geen header nodig is op de homepagina, omdat de navigatie van de homepagina duidelijk is. 
+
 ## Gezamenlijk conclusie - Marwa & Nazneen 🫱🏽‍🫲🏾
