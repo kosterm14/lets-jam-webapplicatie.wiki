@@ -96,4 +96,4 @@ Wingsan deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
 * Het is duidelijk! wist waar ik naartoe moest.
 
-## Gezamenlijk conclusie Marwa - Nazneen 🫱🏽‍🫲🏾
+## Gezamenlijk conclusie - Marwa & Nazneen 🫱🏽‍🫲🏾
