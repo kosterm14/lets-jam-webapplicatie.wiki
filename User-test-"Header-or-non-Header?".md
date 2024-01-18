@@ -79,7 +79,7 @@ Riley deed er 3s erover om de artikelen pagina te vinden op de homepagina.
 
 * Het was duidelijk, kon het ene (artikel) vinden.
 
-** Anna ( FDND student)**
+**Anna ( FDND student)**
 
 Anna deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
@@ -87,7 +87,7 @@ Anna deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
 * Was duidelijk zag het meteen.
 
-** Wingsan ( FDND student)**
+**Wingsan ( FDND student)**
 
 
 Wingsan deed er 2s erover om de artikelen pagina te vinden op de homepagina.
