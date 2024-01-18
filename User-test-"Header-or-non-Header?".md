@@ -48,7 +48,7 @@ Om te bepalen of de header blijft of niet, hebben we besloten om weer een gebrui
 
 ### Aida (mijn moeder)
 
-Mijn moeder deed er 2s erover.
+Mijn moeder deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
 Feedback: 
 
@@ -56,12 +56,18 @@ Feedback:
 
 ### Sascha ( FDND student)
 
-Sascha deed er 4s erover.
+Sascha deed er 4s erover om de artikelen pagina te vinden op de homepagina.
 
 Feedback: 
 
 * Het was duidelijk, wist gelijk waar ze naartoe moest. 
 
 
+### Sammy
 
+Sammy deed er 5s erover om de artikelen pagina te vinden op de homepagina.
+
+Feedback: 
+
+* Het is erg logisch en duidelijk.
 
