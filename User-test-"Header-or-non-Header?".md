@@ -107,3 +107,5 @@ Wingsan deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 Uit de non header test is gebleken dat de homepagina navigatie duidelijk is, iedereen kon de artikelen homepagina snel vinden in de homepagina navigatie. Ik vind daarom dat er geen header nodig is op de homepagina, omdat de navigatie van de homepagina duidelijk is. 
 
 ## Gezamenlijk conclusie - Marwa & Nazneen 🫱🏽‍🫲🏾
+
+We hebben samengezeten en onze testresultaten met elkaar besproken. We zijn tot conclusie gekomen dat er geen groot verschil is tussen het weglaten van de header of het hebben van een header op de homepagina. Omdat de eindgebruiker even snel kan navigeren naar de betreffende pagina met of zonder header. We hebben besloten om toch de header te laten op de homepagina omdat er een searchbar moet komen in de header. Als de de searchbar niet nodig was, zouden we de header weg laten
