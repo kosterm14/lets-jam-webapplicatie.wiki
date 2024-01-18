@@ -78,3 +78,7 @@ Riley deed er 3s erover om de artikelen pagina te vinden op de homepagina.
 Feedback: 
 
 * Het was duidelijk, kon het ene (artikel) vinden.
+
+### Anna ( FDND student)
+
+### Wingsan ( FDND student)
