@@ -36,5 +36,14 @@ Nade deed er 1 min over om deze drie taken uit te voeren, en dit was haar feedba
 
 ## Usertest Non Header - Nazneen
 
+Ik heb in sprint 16 een user test gedaan om te kijken of er headers geplaatst moeten worden op alle pagina’s. Uit mijn test is gebleken dat er geen header nodig is voor op de homepagina, maar wel voor onze andere pagina’s (kennisclips, artikelen over enz). Uiteindelijk is de header toch geïmplementeerd op de homepagina en is er een gezonde discussie ontstaan in ons team, of er wel of geen header op de pagina moet komen te staan. Ik was een van de teamleden die vonden dat er geen extra header nodig is op de homepagina. 
+
+Om te bepalen of de header blijft of niet, hebben we besloten om weer een gebruikerstest uit te voeren. Ik heb de gebruikerstest zonder header uitgevoerd.
+
+***
+
+
+
+
 `Ik heb de volgende vraag gesteld om de test uit te voeren:`
 1. Ik wil graag naar de artikelen pagina gaan om een artikel te lezen.
