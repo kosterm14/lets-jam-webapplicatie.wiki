@@ -61,6 +61,9 @@ Mijn moeder deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
 Sascha deed er 4s erover om de artikelen pagina te vinden op de homepagina.
 
+<img width="200" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/kosterm14/lets-jam-webapplicatie/assets/112861261/02f205b8-382a-4d4e-a785-a5d9162ceda0">
+
+
 🗣️ Feedback: 
 
 * Het was duidelijk, wist gelijk waar ze naartoe moest. 
