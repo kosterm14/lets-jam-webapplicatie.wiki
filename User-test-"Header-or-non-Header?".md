@@ -46,7 +46,7 @@ Om te bepalen of de header blijft of niet, hebben we besloten om weer een gebrui
 
 ----
 
-### Aida (mijn moeder)
+**Aida (mijn moeder)**
 
 Mijn moeder deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
@@ -54,7 +54,7 @@ Mijn moeder deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
 * Het was duidelijker dan de vorige keer.
 
-### Sascha ( FDND student)
+**Sascha ( FDND student)**
 
 Sascha deed er 4s erover om de artikelen pagina te vinden op de homepagina.
 
@@ -63,7 +63,7 @@ Sascha deed er 4s erover om de artikelen pagina te vinden op de homepagina.
 * Het was duidelijk, wist gelijk waar ze naartoe moest. 
 
 
-### Sammy ( FDND student)
+**Sammy ( FDND student)**
 
 Sammy deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
@@ -71,7 +71,7 @@ Sammy deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
 * Het is erg logisch en duidelijk.
 
-### Riley ( FDND student)
+**Riley ( FDND student)**
 
 Riley deed er 3s erover om de artikelen pagina te vinden op de homepagina.
 
@@ -79,7 +79,7 @@ Riley deed er 3s erover om de artikelen pagina te vinden op de homepagina.
 
 * Het was duidelijk, kon het ene (artikel) vinden.
 
-### Anna ( FDND student)
+** Anna ( FDND student)**
 
 Anna deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
@@ -87,7 +87,7 @@ Anna deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
 * Was duidelijk zag het meteen.
 
-### Wingsan ( FDND student)
+** Wingsan ( FDND student)**
 
 
 Wingsan deed er 2s erover om de artikelen pagina te vinden op de homepagina.
@@ -95,3 +95,5 @@ Wingsan deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 🗣️ Feedback: 
 
 * Het is duidelijk! wist waar ik naartoe moest.
+
+## Gezamenlijke conclusie 
