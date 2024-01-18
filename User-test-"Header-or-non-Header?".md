@@ -63,7 +63,7 @@ Feedback:
 * Het was duidelijk, wist gelijk waar ze naartoe moest. 
 
 
-### Sammy
+### Sammy ( FDND student)
 
 Sammy deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
@@ -71,7 +71,7 @@ Feedback:
 
 * Het is erg logisch en duidelijk.
 
-### Riley
+### Riley ( FDND student)
 
 Riley deed er 3s erover om de artikelen pagina te vinden op de homepagina.
 
