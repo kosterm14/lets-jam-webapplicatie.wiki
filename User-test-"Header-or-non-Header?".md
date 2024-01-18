@@ -52,4 +52,4 @@ Mijn moeder deed er 2s erover.
 
 Feedback: 
 
-* Het was duidelijker dan de vorige keer, zag het meteen.
+* Het was duidelijker dan de vorige keer.
