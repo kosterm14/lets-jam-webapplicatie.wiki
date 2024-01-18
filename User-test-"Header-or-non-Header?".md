@@ -40,10 +40,8 @@ Ik heb in sprint 16 een user test gedaan om te kijken of er headers geplaatst mo
 
 Om te bepalen of de header blijft of niet, hebben we besloten om weer een gebruikerstest uit te voeren. Ik heb de gebruikerstest zonder header uitgevoerd.
 
-***
-
-
-
 
 `Ik heb de volgende vraag gesteld om de test uit te voeren:`
 1. Ik wil graag naar de artikelen pagina gaan om een artikel te lezen.
+
+----
