@@ -50,7 +50,7 @@ Om te bepalen of de header blijft of niet, hebben we besloten om weer een gebrui
 
 Mijn moeder deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
-Feedback: 
+🗣️ Feedback: 
 
 * Het was duidelijker dan de vorige keer.
 
@@ -58,7 +58,7 @@ Feedback:
 
 Sascha deed er 4s erover om de artikelen pagina te vinden op de homepagina.
 
-Feedback: 
+🗣️ Feedback: 
 
 * Het was duidelijk, wist gelijk waar ze naartoe moest. 
 
@@ -67,7 +67,7 @@ Feedback:
 
 Sammy deed er 5s erover om de artikelen pagina te vinden op de homepagina.
 
-Feedback: 
+🗣️ Feedback: 
 
 * Het is erg logisch en duidelijk.
 
@@ -75,10 +75,23 @@ Feedback:
 
 Riley deed er 3s erover om de artikelen pagina te vinden op de homepagina.
 
-Feedback: 
+🗣️ Feedback: 
 
 * Het was duidelijk, kon het ene (artikel) vinden.
 
 ### Anna ( FDND student)
 
+Anna deed er 5s erover om de artikelen pagina te vinden op de homepagina.
+
+🗣️ Feedback: 
+
+* Was duidelijk zag het meteen.
+
 ### Wingsan ( FDND student)
+
+
+Wingsan deed er 2s erover om de artikelen pagina te vinden op de homepagina.
+
+🗣️ Feedback: 
+
+* Het is duidelijk! wist waar ik naartoe moest.
