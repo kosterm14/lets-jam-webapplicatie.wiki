@@ -45,3 +45,11 @@ Om te bepalen of de header blijft of niet, hebben we besloten om weer een gebrui
 1. Ik wil graag naar de artikelen pagina gaan om een artikel te lezen.
 
 ----
+
+### Aida (mijn moeder)
+
+Mijn moeder deed er 2s erover.
+
+Feedback: 
+
+* Het was duidelijker dan de vorige keer, zag het meteen.
