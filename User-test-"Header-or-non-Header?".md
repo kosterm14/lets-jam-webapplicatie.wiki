@@ -108,4 +108,4 @@ Uit de non header test is gebleken dat de homepagina navigatie duidelijk is, ied
 
 ## Gezamenlijk conclusie - Marwa & Nazneen 🫱🏽‍🫲🏾
 
-We hebben samengezeten en onze testresultaten met elkaar besproken. We zijn tot conclusie gekomen dat er geen groot verschil is tussen het weglaten van de header of het hebben van een header op de homepagina. Omdat de eindgebruiker even snel kan navigeren naar de betreffende pagina met of zonder header. We hebben besloten om toch de header te laten op de homepagina omdat er een searchbar moet komen in de header. Als de de searchbar niet nodig was, zouden we de header weg laten
+We hebben samengezeten en onze testresultaten met elkaar besproken. We zijn tot conclusie gekomen dat er geen groot verschil is tussen het weglaten van de header of het hebben van een header op de homepagina. Omdat de eindgebruiker even snel kan navigeren naar de betreffende pagina met of zonder header. We hebben besloten om toch de header te laten op de homepagina omdat er een searchbar moet komen in de header. Als de de searchbar niet nodig was, zouden we de header weg laten op de homepagina.
