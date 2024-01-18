@@ -50,6 +50,9 @@ Om te bepalen of de header blijft of niet, hebben we besloten om weer een gebrui
 
 Mijn moeder deed er 2s erover om de artikelen pagina te vinden op de homepagina.
 
+<img width="300" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/kosterm14/lets-jam-webapplicatie/assets/112861261/abf118f4-17fe-417c-bda9-1471634ee108">
+
+
 🗣️ Feedback: 
 
 * Het was duidelijker dan de vorige keer.
