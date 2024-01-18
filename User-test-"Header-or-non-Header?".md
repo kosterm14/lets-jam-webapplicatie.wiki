@@ -53,3 +53,15 @@ Mijn moeder deed er 2s erover.
 Feedback: 
 
 * Het was duidelijker dan de vorige keer.
+
+### Sascha ( FDND student)
+
+Sascha deed er 4s erover.
+
+Feedback: 
+
+* Het was duidelijk, wist gelijk waar ze naartoe moest. 
+
+
+
+
