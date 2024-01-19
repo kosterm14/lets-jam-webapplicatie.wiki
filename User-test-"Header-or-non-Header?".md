@@ -32,6 +32,20 @@ Nade deed er 1 min over om deze drie taken uit te voeren, en dit was haar feedba
 * Het kostte even scrollen om de tekenruimte te vinden.
 * Is er ergens een zoekoptie voor de categorie 'creatief denken', of moet ik daarvoor naar de tekenmethodes?
 
+**Adel📌:** (Mijn vader)
+
+Adel deed er 2 min over om deze drie taken uit te voeren, en dit was zijn feedback:
+
+* Moest goed gaan zoeken voor de tekenruimte
+* Kan ik het opslaan? mijn hartje?
+* Hoe moet ik terug naar home? (pijltije links boven gebruikt)
+
+## Eind conclusie:
+De drie studenten waren sneller en begrepen de website beter dan mijn vader. Niemand merkte op dat er sprake was van dubbele navigatie vanwege de aanwezigheid van een header. Twee studenten vroegen om een zoekbalk, en iedereen vroeg zich af hoe ze terug konden gaan naar de homepage vanaf de pagina met tekenmethodes.
+
+## Gezamenlijk conclusie - Marwa & Nazneen 🫱🏽‍🫲🏾
+
+We hebben samengezeten en onze testresultaten met elkaar besproken. We zijn tot conclusie gekomen dat er geen groot verschil is tussen het weglaten van de header of het hebben van een header op de homepagina. Omdat de eindgebruiker even snel kan navigeren naar de betreffende pagina met of zonder header. We hebben besloten om toch de header te laten op de homepagina omdat er een searchbar moet komen in de header. Als de de searchbar niet nodig was, zouden we de header weg laten op de homepagina.
 
 
 ## Usertest Non Header - Nazneen
