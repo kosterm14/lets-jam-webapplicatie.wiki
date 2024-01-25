@@ -14,6 +14,12 @@ Het viel Joost niet tegen. Hij denkt dat als we nog 1 dag met z'n alle gaan fine
 **Titels alle pagina's**
 - Alle titels moeten H2 zijn.
 
+**Homepage**
+- Data in hygraph zetten
+
+**Over**
+- Data in hygraph zetten
+
 **Lijn bovenaan**
 - Het is een H4, maar moet een H1 worden.
 
@@ -43,10 +49,14 @@ Het viel Joost niet tegen. Hij denkt dat als we nog 1 dag met z'n alle gaan fine
 - Voorbeeld disabled --> geen voorbeeld is hidden
 - Buttons alleen als er meer foto's zijn
 - Spatie tussen tekst blauwe lijn
+- Blur weg?
 
 **Artikelen**
 - Tekst staat de dicht op de button
 - Charley gaat intro's van artikelen sturen
+
+**Kennisclips**
+- Loop einde kennisclips
 
 ### Could have
 
@@ -55,3 +65,35 @@ Het viel Joost niet tegen. Hij denkt dat als we nog 1 dag met z'n alle gaan fine
 
 **Minicursussen** 
 - Status lijn
+
+## Taakverdeling
+
+**Marco**
+- Homepage data
+- Over data
+- Filteren categorieën focus state 
+- Status lijn minicursus 
+- Voorbeeld disabled --> geen voorbeeld is hidden???
+- Buttons alleen als er meer foto's zijn
+- Blur weg
+
+**Marwa** 
+- Loop kennisclips
+- Font-sizes overal fixen
+- Tekenruimte: Disclaimer dat dit een experiment is en er nog aan gewerkt wordt
+
+**Nazneen**
+- Artikelen button afstand (Charley tekst veranderen)
+- Media queries veranderen
+- Intro naar huisstijl
+- Intro artikelen zelf moet broodstijl zijn
+- Artikelen data uit hygraph 
+
+**Danique**
+- Sections fixen uitlijnen beschrijving en stappenplan
+- Kortere intro en uitlijnen tekenmethodes
+- Lange titles fixen dat ze onder elkaar staan
+- Quote zoals opmaak in blog pagina (github agency/schetsen man Charley)
+- Roadmap title (en anderen) moet uitgelijnd zijn op de img
+- Padding links en rechts moet groter bij de oranje blokken
+- Spatie tussen tekst blauwe lijn op stappenplan, voorbeelden en beschrijving
