@@ -91,7 +91,7 @@ Het viel Joost niet tegen. Hij denkt dat als we nog 1 dag met z'n alle gaan fine
 - Sections fixen uitlijnen beschrijving en stappenplan
 - Kortere intro en uitlijnen tekenmethodes
 - Lange titles fixen dat ze onder elkaar staan
-- Quote zoals opmaak in blog pagina (github agency/schetsen man Charley)
+- Quote zoals opmaak in blog pagina (github agency/schetsen man Charley) // Uitlijnen naar links
 - Roadmap title (en anderen) moet uitgelijnd zijn op de img
 - Padding links en rechts moet groter bij de oranje blokken
 - Spatie tussen tekst blauwe lijn op stappenplan, voorbeelden en beschrijving
