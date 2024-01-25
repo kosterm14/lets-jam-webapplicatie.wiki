@@ -74,8 +74,6 @@ Het viel Joost niet tegen. Hij denkt dat als we nog 1 dag met z'n alle gaan fine
 - Filteren categorieën focus state 
 - Status lijn minicursus 
 - Voorbeeld disabled --> geen voorbeeld is hidden???
-- Buttons alleen als er meer foto's zijn
-- Blur weg
 
 **Marwa** 
 - Loop kennisclips
@@ -97,3 +95,7 @@ Het viel Joost niet tegen. Hij denkt dat als we nog 1 dag met z'n alle gaan fine
 - Roadmap title (en anderen) moet uitgelijnd zijn op de img
 - Padding links en rechts moet groter bij de oranje blokken
 - Spatie tussen tekst blauwe lijn op stappenplan, voorbeelden en beschrijving
+
+**Could have**
+- Buttons alleen als er meer foto's zijn 
+- Blur weg 
