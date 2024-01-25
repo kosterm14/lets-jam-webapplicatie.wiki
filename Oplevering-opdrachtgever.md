@@ -79,11 +79,11 @@ Het viel Joost niet tegen. Hij denkt dat als we nog 1 dag met z'n alle gaan fine
 - Loop kennisclips
 - Font-sizes overal fixen
 - Tekenruimte: Disclaimer dat dit een experiment is en er nog aan gewerkt wordt
+- Intro naar huisstijl
 
 **Nazneen**
 - Artikelen button afstand (Charley tekst veranderen)
 - Media queries veranderen
-- Intro naar huisstijl
 - Intro artikelen zelf moet broodstijl zijn
 - Artikelen data uit hygraph 
 
