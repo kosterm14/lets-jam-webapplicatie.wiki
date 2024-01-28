@@ -1,6 +1,8 @@
 ## Eerste versie
 
-De officiele eerste versie van Visual thinking gaat binnenkort live. Wij zijn erg trots op hoe ver we tot nu toe zijn gekomen! We hebben een nieuwe repository gemaakt en naar de fdnd-agency gestuurd. Hiervoor hebben we een nieuwe readme, projectboard en goed ingevulde wiki aangemaakt en overgezet.
+De officiele eerste versie van Visual thinking gaat binnenkort live. Wij zijn erg trots op hoe ver we tot nu toe zijn gekomen! Zie hier de [live](https://lets-jam-webapplicatie-weld.vercel.app/) link van nu.
+
+We hebben een nieuwe repository gemaakt en naar de fdnd-agency gestuurd. Hiervoor hebben we een nieuwe readme, projectboard en goed ingevulde wiki aangemaakt en overgezet.
 
 ### Readme
 
